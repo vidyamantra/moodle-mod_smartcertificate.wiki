@@ -6,3 +6,11 @@ Smart Certificate has grade, signature, outcomes, border, seals etc that would n
 
 Its various attributes like borders, watermarks, seals, signatures, outcomes, grades etc make smart certificate more effective.
 
+
+## Main Features
+* Certificate existing data will not be changed once certificate has been downloaded.
+
+* Administrator have power to view any student' s certification record and can delete any student's certificate
+  For allow them to download updated certificate.
+  
+* Certificate can be shared on LinkedIn.
