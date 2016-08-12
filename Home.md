@@ -14,3 +14,7 @@ Its various attributes like borders, watermarks, seals, signatures, outcomes, gr
   For allow them to download updated certificate.
   
 * Certificate can be shared on LinkedIn.
+
+## Dependencies
+[Smart Certificate Search](https://github.com/vidyamantra/moodle-tool_smartcertificatesearch) is required to 
+run Smart Certificate
